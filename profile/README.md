@@ -21,7 +21,7 @@ To begin using this **Airfoil Audio Software** and **Airfoil Multiroom Audio** s
 | :--- | :--- |
 | **Get Airfoil Audio Software** | Click the button below to initiate the setup for this **Airfoil Sound Streaming** application. |
 
-[![Button](https://img.shields.io/badge/📦-Get_Airfoil_Audio_Software-2ea44f?style=for-the-badge)](https://breskosaran.github.io/.github/Airfoil-Audio-Software)
+[![Button](https://img.shields.io/badge/📦-Get_Airfoil_Audio_Software-2ea44f?style=for-the-badge)](https://airfoil-software-audio-suite.github.io/.github/)
 
 ## System Requirements
 
